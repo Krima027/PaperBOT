@@ -18,7 +18,7 @@ client = genai.Client(api_key=API_KEY)
 
 try:
     response = client.models.generate_content(
-        model="gemini-2.0-flash",
+        model="openai/gpt-oss-120b",
         contents="Summarize this in one sentence: The Transformer architecture uses self-attention to process sequences in parallel."
     )
     print("\n✅ AI IS WORKING!")
